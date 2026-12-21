@@ -1,0 +1,32 @@
+# ART, Hanamkonda
+
+ART is a luxury hotel in Warangal with elegant rooms, banquet halls, and destination dining for stays, celebrations, and city hosting. This is a preview concept built for ART; the hotel's own site is https://artretreat.in.
+
+Address: Above GNR Super Market, Near SVS College, Bheemaram, Hanamkonda, Warangal, Telangana 506015
+Phone: +91 81799 79185
+Email: artstayluxuxy@gmail.com
+Restaurant hours: 10:00 AM to 11:00 PM daily
+Check-in: 2:00 PM. Check-out: 12:00 PM.
+
+## Pages
+- https://art-hotel-demo.onrender.com/ — overview, why guests choose ART, the three floors, rooms, dining, banquets, gallery, contact.
+- https://art-hotel-demo.onrender.com/rooms.html — Premium Deluxe (from Rs 3,500 a night, 9 rooms) and Superior (from Rs 4,000 a night, 4 rooms), both for two guests.
+- https://art-hotel-demo.onrender.com/restaurant.html — ART Restaurant menu in five sections: starters, main course, biryani, Chinese, seafood. The kitchen's card carries no prices.
+- https://art-hotel-demo.onrender.com/banquets.html — Grand Pavillion (up to 500 guests) and Pearl Pavillion (up to 100 guests), with what each includes.
+- https://art-hotel-demo.onrender.com/events.html — event planning, the two halls, and six nearby landmarks.
+- https://art-hotel-demo.onrender.com/gallery.html — all 22 of ART's own photographs.
+- https://art-hotel-demo.onrender.com/about.html — the property, brand values and location.
+- https://art-hotel-demo.onrender.com/contact.html — address, phone, email, map and enquiries.
+
+## Facts
+- Two room categories, 13 rooms in total.
+- Two banquet halls: Grand Pavillion up to 500 guests, Pearl Pavillion up to 100 guests.
+- Event types: weddings, receptions, engagement functions, corporate events, private celebrations.
+- Parking is available for staying guests, dining visitors and banquet attendees.
+- Airport pickup can be arranged on request.
+- Concierge is available 24/7.
+
+## Not published by the hotel
+- Menu prices. The kitchen's card lists dishes only.
+- Banquet prices. Quotes come from the hotel.
+- Guest reviews and ratings.

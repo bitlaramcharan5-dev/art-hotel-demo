@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://art-hotel-demo.onrender.com/sitemap.xml
